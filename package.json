@@ -1,0 +1,28 @@
+{
+  "name": "orvane",
+  "productName": "Orvane",
+  "version": "0.1.0",
+  "description": "Orvane Minecraft Launcher",
+  "main": "main.js",
+  "author": "Orvane",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64 --publish never"
+  },
+  "dependencies": {
+    "minecraft-launcher-core": "^3.18.0"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.0"
+  },
+  "build": {
+    "appId": "app.orvane.launcher",
+    "productName": "Orvane",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "preload.js", "renderer/**", "package.json"],
+    "win": { "target": ["nsis", "portable"], "artifactName": "Orvane-${version}-${target}.${ext}" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}
