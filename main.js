@@ -2,7 +2,7 @@ const { app, BrowserWindow, ipcMain, dialog, shell } = require('electron');
 const path = require('path'), fs = require('fs'), os = require('os'), cp = require('child_process');
 const { Client, Authenticator } = require('minecraft-launcher-core');
 
-const REPO = 'UnknownHiddenShadow/orvane'; // <- change to your GitHub repo for update checks
+const REPO = 'UnknownHiddenShadow/OrvaneLauncher'; // <- change to your GitHub repo for update checks
 const UA = { 'User-Agent': 'Orvane-Launcher' };
 const DEF = { lang: 'fa', theme: 'dark', mcDir: '', ram: 2048, javaPath: '', jvmArgs: '', player: '', installed: [], defaultId: '', keepOpen: true };
 let win, cfgPath, cfg, running = null, vcache = null;
