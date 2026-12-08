@@ -22,7 +22,7 @@
     "productName": "Orvane",
     "directories": { "output": "dist" },
     "files": ["main.js", "preload.js", "renderer/**", "package.json"],
-    "win": { "target": ["nsis", "portable"], "artifactName": "Orvane-${version}-${target}.${ext}" },
+    "win": { "target": ["nsis", "portable"], "artifactName": "Orvane-${version}-${arch}.${ext}" },
     "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
   }
 }
